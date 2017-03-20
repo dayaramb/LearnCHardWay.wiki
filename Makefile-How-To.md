@@ -1,6 +1,6 @@
 The Syntax of Makefile
 
-'''
+'''c
 all:ex1
 CFLAGS=-Wall -g
 
